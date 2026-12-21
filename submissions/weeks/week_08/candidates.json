@@ -1,0 +1,282 @@
+{
+  "withheld": [
+    16,
+    20,
+    22
+  ],
+  "profile": "full",
+  "catalog_sha256": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+  "mark": {
+    "family": "vonmises",
+    "kappa_phi": 100.0,
+    "tau": 30.0,
+    "ell": 3.0,
+    "w": null,
+    "frame": "tracking"
+  },
+  "rule": "Lowest development mean NLL per family. Withheld cycles remain sealed.",
+  "candidates": {
+    "parametric": {
+      "name": "base-parametric",
+      "spec": {
+        "base": "parametric",
+        "cond": "amp_hemi",
+        "mech": "film",
+        "encode": "raw",
+        "hist": "bank",
+        "pool": "additive",
+        "capacity": "w48d3",
+        "emission": "threshold",
+        "init": "warm",
+        "optimizer": "adam",
+        "clock": "per_fold"
+      },
+      "development_nll": -38.58170756474833,
+      "seed": 42,
+      "epochs": null,
+      "digest": "aace7497e32bc98037638d2239885eaef446e80f06d02a36e0bdf117f4067ca9",
+      "folds": [
+        14,
+        19,
+        21
+      ],
+      "rows": [
+        {
+          "hemicycle": "14N",
+          "cycle": 14,
+          "delta": 0.05038465388638194,
+          "n": 614,
+          "predicted": 668.8044259510141,
+          "nll/yr (area record)": -12.014661809744943,
+          "ks (area record)": 0.030344497302792317,
+          "ks_p": 0.6128477579484987
+        },
+        {
+          "hemicycle": "14S",
+          "cycle": 14,
+          "delta": 0.04530700189668316,
+          "n": 639,
+          "predicted": 610.8277972342892,
+          "nll/yr (area record)": -7.43388249678465,
+          "ks (area record)": 0.06577213947016303,
+          "ks_p": 0.007576165906431201
+        },
+        {
+          "hemicycle": "19N",
+          "cycle": 19,
+          "delta": -0.21227922756523598,
+          "n": 1590,
+          "predicted": 1476.6967761251956,
+          "nll/yr (area record)": -84.40770255587428,
+          "ks (area record)": 0.033621460999057606,
+          "ks_p": 0.05369830823627586
+        },
+        {
+          "hemicycle": "19S",
+          "cycle": 19,
+          "delta": 0.26720481261109,
+          "n": 1121,
+          "predicted": 1169.1207506764335,
+          "nll/yr (area record)": -53.62064843575876,
+          "ks (area record)": 0.026540494788175217,
+          "ks_p": 0.40169594463098157
+        },
+        {
+          "hemicycle": "21N",
+          "cycle": 21,
+          "delta": 0.028589650037625314,
+          "n": 1025,
+          "predicted": 1009.8858759238105,
+          "nll/yr (area record)": -36.12069695624371,
+          "ks (area record)": 0.019060508902073503,
+          "ks_p": 0.84334148062672
+        },
+        {
+          "hemicycle": "21S",
+          "cycle": 21,
+          "delta": 0.27145317944990066,
+          "n": 1049,
+          "predicted": 1025.8897381810207,
+          "nll/yr (area record)": -37.89265313408362,
+          "ks (area record)": 0.024190998136563113,
+          "ks_p": 0.5628157009560677
+        }
+      ]
+    },
+    "neural": {
+      "name": "init-history_start",
+      "spec": {
+        "base": "neural",
+        "cond": "amp_hemi",
+        "mech": "film",
+        "encode": "raw",
+        "hist": "bank",
+        "pool": "additive",
+        "capacity": "w48d3",
+        "emission": "threshold",
+        "init": "history_start",
+        "optimizer": "adam",
+        "clock": "per_fold"
+      },
+      "development_nll": -38.27957530599834,
+      "seed": 42,
+      "epochs": 150,
+      "digest": "50e1d5597b4ebbe68e3e3c859115b8e97245de963f828a7e664949757833db22",
+      "folds": [
+        14,
+        19,
+        21
+      ],
+      "rows": [
+        {
+          "hemicycle": "14N",
+          "cycle": 14,
+          "delta": 0.05038465388638194,
+          "n": 614,
+          "predicted": 679.9091159463636,
+          "nll/yr (area record)": -12.135492723443443,
+          "ks (area record)": 0.037925615448242356,
+          "ks_p": 0.3318804270068074
+        },
+        {
+          "hemicycle": "14S",
+          "cycle": 14,
+          "delta": 0.04530700189668316,
+          "n": 639,
+          "predicted": 563.9281861691493,
+          "nll/yr (area record)": -6.913770927292656,
+          "ks (area record)": 0.07581018025054886,
+          "ks_p": 0.0012196111202706686
+        },
+        {
+          "hemicycle": "19N",
+          "cycle": 19,
+          "delta": -0.21227922756523598,
+          "n": 1590,
+          "predicted": 1601.0160931147582,
+          "nll/yr (area record)": -83.8496417461464,
+          "ks (area record)": 0.02177640284254226,
+          "ks_p": 0.431827137525468
+        },
+        {
+          "hemicycle": "19S",
+          "cycle": 19,
+          "delta": 0.26720481261109,
+          "n": 1121,
+          "predicted": 1158.8230771253895,
+          "nll/yr (area record)": -53.118772380756354,
+          "ks (area record)": 0.022967355765634467,
+          "ks_p": 0.5871370629233993
+        },
+        {
+          "hemicycle": "21N",
+          "cycle": 21,
+          "delta": 0.028589650037625314,
+          "n": 1025,
+          "predicted": 1012.4082947059668,
+          "nll/yr (area record)": -35.81810456892524,
+          "ks (area record)": 0.016961123133085787,
+          "ks_p": 0.9247006281643654
+        },
+        {
+          "hemicycle": "21S",
+          "cycle": 21,
+          "delta": 0.27145317944990066,
+          "n": 1049,
+          "predicted": 1033.2161865263165,
+          "nll/yr (area record)": -37.84166948942596,
+          "ks (area record)": 0.025128668155818545,
+          "ks_p": 0.5136185886008187
+        }
+      ]
+    },
+    "hybrid": {
+      "name": "base-hybrid",
+      "spec": {
+        "base": "hybrid",
+        "cond": "amp_hemi",
+        "mech": "film",
+        "encode": "raw",
+        "hist": "bank",
+        "pool": "additive",
+        "capacity": "w48d3",
+        "emission": "threshold",
+        "init": "warm",
+        "optimizer": "adam",
+        "clock": "per_fold"
+      },
+      "development_nll": -36.05720900182878,
+      "seed": 42,
+      "epochs": 150,
+      "digest": "446168557d8f4a373c4c9aacb490a7fe034db46564701a43bbc40d6439484425",
+      "folds": [
+        14,
+        19,
+        21
+      ],
+      "rows": [
+        {
+          "hemicycle": "14N",
+          "cycle": 14,
+          "delta": 0.05038465388638194,
+          "n": 614,
+          "predicted": 727.214856781322,
+          "nll/yr (area record)": -8.507699732492018,
+          "ks (area record)": 0.04475258888651279,
+          "ks_p": 0.1658119130534742
+        },
+        {
+          "hemicycle": "14S",
+          "cycle": 14,
+          "delta": 0.04530700189668316,
+          "n": 639,
+          "predicted": 581.259627755407,
+          "nll/yr (area record)": -5.725180684813033,
+          "ks (area record)": 0.09060381446263865,
+          "ks_p": 5.1489819887638936e-05
+        },
+        {
+          "hemicycle": "19N",
+          "cycle": 19,
+          "delta": -0.21227922756523598,
+          "n": 1590,
+          "predicted": 1458.6276078830824,
+          "nll/yr (area record)": -80.48654709895993,
+          "ks (area record)": 0.048174758736732604,
+          "ks_p": 0.0012042042458288787
+        },
+        {
+          "hemicycle": "19S",
+          "cycle": 19,
+          "delta": 0.26720481261109,
+          "n": 1121,
+          "predicted": 1234.028856375134,
+          "nll/yr (area record)": -50.944519478823665,
+          "ks (area record)": 0.03878725791760462,
+          "ks_p": 0.06679035420900592
+        },
+        {
+          "hemicycle": "21N",
+          "cycle": 21,
+          "delta": 0.028589650037625314,
+          "n": 1025,
+          "predicted": 1025.1693083949272,
+          "nll/yr (area record)": -34.89140832909502,
+          "ks (area record)": 0.0184809676470854,
+          "ks_p": 0.8685145889137988
+        },
+        {
+          "hemicycle": "21S",
+          "cycle": 21,
+          "delta": 0.27145317944990066,
+          "n": 1049,
+          "predicted": 993.1325717134945,
+          "nll/yr (area record)": -35.78789868678901,
+          "ks (area record)": 0.040649541450370585,
+          "ks_p": 0.060735050160218074
+        }
+      ]
+    }
+  },
+  "checksum": "7886aab0b9df01e21a28c4eb57fe857b764970554b7b4bd4387838594608ca76"
+}

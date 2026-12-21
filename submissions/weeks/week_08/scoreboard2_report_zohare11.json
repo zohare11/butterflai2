@@ -1,0 +1,1716 @@
+{
+ "student": "zohare11",
+ "schema": [
+  "student",
+  "name",
+  "spec",
+  "folds",
+  "seed",
+  "epochs",
+  "profile",
+  "nll_per_wing_year",
+  "median_ks",
+  "wing_se",
+  "cycle_se",
+  "floor",
+  "mark_gain_per_event",
+  "mark_settings",
+  "digest",
+  "protocol",
+  "wings"
+ ],
+ "rows": [
+  {
+   "student": "zohare11",
+   "name": "reference",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -35.69571335763084,
+   "median_ks": 0.03338091348056134,
+   "wing_se": 0.0,
+   "cycle_se": 0.0,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "3dfc598bcea596f6e7fab35f785c854e7f84cf5dd174cff760ce07b6d3b60b18",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 735.1994133792223,
+     "nll/yr (area record)": -8.902650090190079,
+     "ks (area record)": 0.04580997270018361,
+     "ks_p": 0.14732777697511645
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 496.9185486071871,
+     "nll/yr (area record)": -5.087171631584721,
+     "ks (area record)": 0.12716769237954983,
+     "ks_p": 1.815238312387887e-09
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1542.9588365370598,
+     "nll/yr (area record)": -79.88907462399376,
+     "ks (area record)": 0.03342870704781323,
+     "ks_p": 0.05595911305310575
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1191.2689003568607,
+     "nll/yr (area record)": -49.837178990765544,
+     "ks (area record)": 0.03156900078918967,
+     "ks_p": 0.2094055016645796
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1010.6115126865121,
+     "nll/yr (area record)": -34.506205396744,
+     "ks (area record)": 0.0199674195993651,
+     "ks_p": 0.8006579959909687
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1014.3407208221086,
+     "nll/yr (area record)": -35.95199941250688,
+     "ks (area record)": 0.03333311991330945,
+     "ks_p": 0.1899305306162855
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "base-parametric",
+   "spec": {
+    "base": "parametric",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": null,
+   "profile": "full",
+   "nll_per_wing_year": -38.58170756474833,
+   "median_ks": 0.028442496045483767,
+   "wing_se": 0.4591024844604695,
+   "cycle_se": 0.6896249077027597,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "aace7497e32bc98037638d2239885eaef446e80f06d02a36e0bdf117f4067ca9",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 668.8044259510141,
+     "nll/yr (area record)": -12.014661809744943,
+     "ks (area record)": 0.030344497302792317,
+     "ks_p": 0.6128477579484987
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 610.8277972342892,
+     "nll/yr (area record)": -7.43388249678465,
+     "ks (area record)": 0.06577213947016303,
+     "ks_p": 0.007576165906431201
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1476.6967761251956,
+     "nll/yr (area record)": -84.40770255587428,
+     "ks (area record)": 0.033621460999057606,
+     "ks_p": 0.05369830823627586
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1169.1207506764335,
+     "nll/yr (area record)": -53.62064843575876,
+     "ks (area record)": 0.026540494788175217,
+     "ks_p": 0.40169594463098157
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1009.8858759238105,
+     "nll/yr (area record)": -36.12069695624371,
+     "ks (area record)": 0.019060508902073503,
+     "ks_p": 0.84334148062672
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1025.8897381810207,
+     "nll/yr (area record)": -37.89265313408362,
+     "ks (area record)": 0.024190998136563113,
+     "ks_p": 0.5628157009560677
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "init-history_start",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "history_start",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -38.27957530599834,
+   "median_ks": 0.024048011960726506,
+   "wing_se": 0.42726106824020954,
+   "cycle_se": 0.5838370332802514,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "50e1d5597b4ebbe68e3e3c859115b8e97245de963f828a7e664949757833db22",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 679.9091159463636,
+     "nll/yr (area record)": -12.135492723443443,
+     "ks (area record)": 0.037925615448242356,
+     "ks_p": 0.3318804270068074
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 563.9281861691493,
+     "nll/yr (area record)": -6.913770927292656,
+     "ks (area record)": 0.07581018025054886,
+     "ks_p": 0.0012196111202706686
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1601.0160931147582,
+     "nll/yr (area record)": -83.8496417461464,
+     "ks (area record)": 0.02177640284254226,
+     "ks_p": 0.431827137525468
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1158.8230771253895,
+     "nll/yr (area record)": -53.118772380756354,
+     "ks (area record)": 0.022967355765634467,
+     "ks_p": 0.5871370629233993
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1012.4082947059668,
+     "nll/yr (area record)": -35.81810456892524,
+     "ks (area record)": 0.016961123133085787,
+     "ks_p": 0.9247006281643654
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1033.2161865263165,
+     "nll/yr (area record)": -37.84166948942596,
+     "ks (area record)": 0.025128668155818545,
+     "ks_p": 0.5136185886008187
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "base-hybrid",
+   "spec": {
+    "base": "hybrid",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -36.05720900182878,
+   "median_ks": 0.04270106516844169,
+   "wing_se": 0.22638119728388242,
+   "cycle_se": 0.24547587668797258,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "446168557d8f4a373c4c9aacb490a7fe034db46564701a43bbc40d6439484425",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 727.214856781322,
+     "nll/yr (area record)": -8.507699732492018,
+     "ks (area record)": 0.04475258888651279,
+     "ks_p": 0.1658119130534742
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 581.259627755407,
+     "nll/yr (area record)": -5.725180684813033,
+     "ks (area record)": 0.09060381446263865,
+     "ks_p": 5.1489819887638936e-05
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1458.6276078830824,
+     "nll/yr (area record)": -80.48654709895993,
+     "ks (area record)": 0.048174758736732604,
+     "ks_p": 0.0012042042458288787
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1234.028856375134,
+     "nll/yr (area record)": -50.944519478823665,
+     "ks (area record)": 0.03878725791760462,
+     "ks_p": 0.06679035420900592
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1025.1693083949272,
+     "nll/yr (area record)": -34.89140832909502,
+     "ks (area record)": 0.0184809676470854,
+     "ks_p": 0.8685145889137988
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 993.1325717134945,
+     "nll/yr (area record)": -35.78789868678901,
+     "ks (area record)": 0.040649541450370585,
+     "ks_p": 0.060735050160218074
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "hist-off",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "off",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -35.733202041354474,
+   "median_ks": 0.04085838197213704,
+   "wing_se": 0.11523392117176516,
+   "cycle_se": 0.14607034499631552,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "ea2d24fb7f9ae6b82725fe9fe34ced4b102175c99bdf964f768d39afdc3174ca",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 744.3436611464654,
+     "nll/yr (area record)": -8.50709454478366,
+     "ks (area record)": 0.048366959983044744,
+     "ks_p": 0.10943024300677562
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 488.0816111122648,
+     "nll/yr (area record)": -5.028318230229328,
+     "ks (area record)": 0.14346720588234207,
+     "ks_p": 6.1144103171845045e-12
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1516.1895344878274,
+     "nll/yr (area record)": -79.94725663076437,
+     "ks (area record)": 0.045433614474254314,
+     "ks_p": 0.002729999437017427
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1170.038786759978,
+     "nll/yr (area record)": -49.904538701530555,
+     "ks (area record)": 0.033387584494465106,
+     "ks_p": 0.16057697002201465
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1005.873612068583,
+     "nll/yr (area record)": -34.98998771934213,
+     "ks (area record)": 0.027596381745669085,
+     "ks_p": 0.40855077583236743
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1010.2846045457441,
+     "nll/yr (area record)": -36.022016421476806,
+     "ks (area record)": 0.03628314947001976,
+     "ks_p": 0.1232609293418987
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "init-count_matched",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "additive",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "count_matched",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -35.72719999335116,
+   "median_ks": 0.032897496325988554,
+   "wing_se": 0.004354286481651611,
+   "cycle_se": 0.006855664010919732,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "6ae948d610b954721ff999d556676a58232999981a2dded02e3cc8280af675ca",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 736.2139791110286,
+     "nll/yr (area record)": -8.947830022687093,
+     "ks (area record)": 0.046226702941164044,
+     "ks_p": 0.1405140541613965
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 497.583629823922,
+     "nll/yr (area record)": -5.130520179203741,
+     "ks (area record)": 0.1254683581068574,
+     "ks_p": 3.1574852637826597e-09
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1540.3045558861033,
+     "nll/yr (area record)": -79.90913225791753,
+     "ks (area record)": 0.03363112556995809,
+     "ks_p": 0.0535870545919056
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1188.7497525764545,
+     "nll/yr (area record)": -49.85870307998533,
+     "ks (area record)": 0.03095889679518804,
+     "ks_p": 0.2281243269652523
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1010.2593742446094,
+     "nll/yr (area record)": -34.536620287347866,
+     "ks (area record)": 0.01907940872022884,
+     "ks_p": 0.8424905970462857
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1019.1590635651377,
+     "nll/yr (area record)": -35.98039413296539,
+     "ks (area record)": 0.032163867082019015,
+     "ks_p": 0.2230994598270587
+    }
+   ]
+  },
+  {
+   "student": "zohare11",
+   "name": "pool-saturating",
+   "spec": {
+    "base": "neural",
+    "cond": "amp_hemi",
+    "mech": "film",
+    "encode": "raw",
+    "hist": "bank",
+    "pool": "saturating",
+    "capacity": "w48d3",
+    "emission": "threshold",
+    "init": "warm",
+    "optimizer": "adam",
+    "clock": "per_fold"
+   },
+   "folds": [
+    14,
+    19,
+    21
+   ],
+   "seed": 42,
+   "epochs": 150,
+   "profile": "full",
+   "nll_per_wing_year": -35.68602825809851,
+   "median_ks": 0.03482449932868814,
+   "wing_se": 0.024837529290278774,
+   "cycle_se": 0.033896545618497816,
+   "floor": 1.0019,
+   "mark_gain_per_event": 0.0344808544034666,
+   "mark_settings": {
+    "spec": {
+     "family": "vonmises",
+     "kappa_phi": 100.0,
+     "tau": 30.0,
+     "ell": 3.0,
+     "w": null,
+     "frame": "tracking"
+    },
+    "nodes": 720,
+    "weights": [
+     {
+      "cycle": 14,
+      "w": 0.2009029671772618,
+      "gain": 0.0624950879758665
+     },
+     {
+      "cycle": 19,
+      "w": 0.2043788748194965,
+      "gain": 0.02504479056130099
+     },
+     {
+      "cycle": 21,
+      "w": 0.21315191448838172,
+      "gain": 0.015902684673232304
+     }
+    ],
+    "aperture_kappa": {
+     "14": 512.0,
+     "19": 512.0,
+     "21": 512.0
+    }
+   },
+   "digest": "1842f979e4d980741babfe627f9642b0e281dad41990933301c56aa02e2d2596",
+   "protocol": {
+    "recipe": {
+     "csv": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+     "version": "dev-area-v2",
+     "mesh": [
+      201,
+      241
+     ],
+     "domain": [
+      0.0,
+      60.0
+     ],
+     "window": [
+      -6.0,
+      11.0
+     ],
+     "profile": "full",
+     "wings": [
+      "12N",
+      "12S",
+      "13N",
+      "13S",
+      "14N",
+      "14S",
+      "15N",
+      "15S",
+      "17N",
+      "17S",
+      "18N",
+      "18S",
+      "19N",
+      "19S",
+      "21N",
+      "21S",
+      "23N",
+      "23S"
+     ],
+     "folds": [
+      14,
+      19,
+      21
+     ],
+     "withheld": [
+      16,
+      20,
+      22
+     ],
+     "analysis_set": [
+      12,
+      23,
+      30.0
+     ],
+     "gauge": [
+      1.0,
+      1.0,
+      15.0
+     ],
+     "headline_amplitude": "area record",
+     "tau_days": [
+      2.0,
+      5.0,
+      15.0,
+      60.0
+     ],
+     "ell_deg": [
+      3.0,
+      10.0
+     ],
+     "history_scope": "same-hemisphere, development-set only",
+     "strictly_past": true,
+     "compensator": "analytic"
+    },
+    "digest": "fb034bd20630"
+   },
+   "wings": [
+    {
+     "hemicycle": "14N",
+     "cycle": 14,
+     "delta": 0.05038465388638194,
+     "n": 614,
+     "predicted": 736.6683372390012,
+     "nll/yr (area record)": -8.82380759864833,
+     "ks (area record)": 0.04719732327503501,
+     "ks_p": 0.1256292905346421
+    },
+    {
+     "hemicycle": "14S",
+     "cycle": 14,
+     "delta": 0.04530700189668316,
+     "n": 639,
+     "predicted": 495.51938383057916,
+     "nll/yr (area record)": -5.078272753956232,
+     "ks (area record)": 0.12863396689277284,
+     "ks_p": 1.1190903667468913e-09
+    },
+    {
+     "hemicycle": "19N",
+     "cycle": 19,
+     "delta": -0.21227922756523598,
+     "n": 1590,
+     "predicted": 1538.9161304113425,
+     "nll/yr (area record)": -79.84712391220839,
+     "ks (area record)": 0.03502523726515605,
+     "ks_p": 0.03948413809931328
+    },
+    {
+     "hemicycle": "19S",
+     "cycle": 19,
+     "delta": 0.26720481261109,
+     "n": 1121,
+     "predicted": 1190.7322345704918,
+     "nll/yr (area record)": -49.79254613892816,
+     "ks (area record)": 0.03150297818539427,
+     "ks_p": 0.21137254381344928
+    },
+    {
+     "hemicycle": "21N",
+     "cycle": 21,
+     "delta": 0.028589650037625314,
+     "n": 1025,
+     "predicted": 1010.1138966064433,
+     "nll/yr (area record)": -34.59800028246645,
+     "ks (area record)": 0.01883028761108596,
+     "ks_p": 0.8535588815261577
+    },
+    {
+     "hemicycle": "21S",
+     "cycle": 21,
+     "delta": 0.27145317944990066,
+     "n": 1049,
+     "predicted": 1012.400231260317,
+     "nll/yr (area record)": -35.9764188623835,
+     "ks (area record)": 0.03462376139222023,
+     "ks_p": 0.15792091658393947
+    }
+   ]
+  }
+ ],
+ "pilot": {
+  "inputs": {
+   "catalog": "be5b107506ab82fcf9658b961f798dbca338854924af22d04b0756d277061dcf",
+   "train": [
+    "12N",
+    "12S",
+    "15N",
+    "15S",
+    "17N",
+    "17S",
+    "18N",
+    "18S",
+    "23N",
+    "23S"
+   ],
+   "monitor": [
+    "13N",
+    "13S"
+   ],
+   "epochs": 900,
+   "seed": 42,
+   "pretrain": 400,
+   "pre_lr": 0.03,
+   "lr": 0.0003,
+   "every": 15,
+   "device": "mps",
+   "torch": "2.14.1",
+   "source": "ac138dff8a7df8f0631f24546795af5e6ef3e1de7ca3ba4d7e4e9b7f1dde52e0",
+   "pilot": "def independent_budget():\n    \"\"\"A shared validation pilot with no access to the three neural scoring cycles.\"\"\"\n    omitted=set(FOLD_CYCLES)|{VALID_CYCLE}\n    train=[h for h in FIT_WINGS if int(h[:-1]) not in omitted]\n    valid=list(FIT_UNITS[VALID_CYCLE])\n    assert not (set(train)&set(valid)) and len(train)==10 and len(valid)==2\n    tuning=dict(catalog=catalog_sha,train=train,monitor=valid,epochs=EPOCHS,seed=SEED,pretrain=PRE_EPOCHS,\n                pre_lr=PRE_LR,lr=BEST_LR,every=15,device=str(DEVICE),torch=torch.__version__,\n                source=RUNNER_SOURCE,pilot=inspect.getsource(independent_budget),baseline=BASELINE_SPEC)\n    key=content_hash(tuning)\n    path=WEEK8/f\"pilot_{key[:16]}.json\"\n    if path.exists():\n        record=read_checked(path)\n        assert record[\"inputs\"]==json.loads(json.dumps(tuning))\n        return record\n    events,clock=fold_events(train)\n    fit=fit_pooled_v2(events,train,Model(BASELINE_SPEC),sweeps=3)\n    slope,inter=np.polyfit([np.log(AREA_AMPLITUDE[h]) for h in train],\n                           [np.log(fit[\"amplitudes\"][h]) for h in train],1)\n    field=dict(spec=BASELINE_SPEC,c=fit[\"shared\"][\"c\"],a_ref=fit[\"a_ref\"],q=fit[\"q\"],amp_map=[inter,slope])\n    target={h:field_of(param_fn(field,h),field[\"c\"],LAM_2D[:,None],S_2D[None,:]) for h in train}\n    held={h:held_arrays(h,clock[\"mu_b\"])[:2] for h in valid}\n    rows,scaler=conditioning_of(train)\n    rows.update(conditioning_of(valid,scaler)[0])\n    module=fit_history_neural(train,history_of(events,train),cond_of=rows,n_cond=N_COND,\n        net_fn=lambda:MenuNet(N_COND,\"raw\",\"film\"),epochs=EPOCHS,seed=SEED,target=target,\n        monitor=valid,monitor_bank=history_of(held,valid),channels=ALL_CHANNELS,val_every=15)\n    curve=[[int(e)+1,float(y)] for e,y in module.monitor_history]\n    assert len(curve)==EPOCHS//15 and np.isfinite(curve).all()\n    record=dict(inputs=tuning,mu_b=clock[\"mu_b\"],curve=curve,budget=min(curve,key=lambda v:v[1])[0])\n    write_checked(path,record)\n    return record\n",
+   "baseline": {
+    "shape": "gamma",
+    "pooling": "shared",
+    "shift": "none",
+    "drift": "exponential",
+    "profile": "gaussian",
+    "width": "constant",
+    "gate": "none",
+    "emission": "threshold"
+   }
+  },
+  "mu_b": 7.9169160442135995,
+  "curve": [
+   [
+    15,
+    -15.923799514770508
+   ],
+   [
+    30,
+    -16.111555099487305
+   ],
+   [
+    45,
+    -16.119930267333984
+   ],
+   [
+    60,
+    -16.133285522460938
+   ],
+   [
+    75,
+    -16.186193466186523
+   ],
+   [
+    90,
+    -16.240446090698242
+   ],
+   [
+    105,
+    -16.28721046447754
+   ],
+   [
+    120,
+    -16.314661026000977
+   ],
+   [
+    135,
+    -16.327043533325195
+   ],
+   [
+    150,
+    -16.327653884887695
+   ],
+   [
+    165,
+    -16.321760177612305
+   ],
+   [
+    180,
+    -16.31165313720703
+   ],
+   [
+    195,
+    -16.297754287719727
+   ],
+   [
+    210,
+    -16.280736923217773
+   ],
+   [
+    225,
+    -16.26029396057129
+   ],
+   [
+    240,
+    -16.235685348510742
+   ],
+   [
+    255,
+    -16.205677032470703
+   ],
+   [
+    270,
+    -16.168245315551758
+   ],
+   [
+    285,
+    -16.120512008666992
+   ],
+   [
+    300,
+    -16.05902862548828
+   ],
+   [
+    315,
+    -15.986798286437988
+   ],
+   [
+    330,
+    -15.913541793823242
+   ],
+   [
+    345,
+    -15.836002349853516
+   ],
+   [
+    360,
+    -15.76006031036377
+   ],
+   [
+    375,
+    -15.695869445800781
+   ],
+   [
+    390,
+    -15.639371871948242
+   ],
+   [
+    405,
+    -15.585000038146973
+   ],
+   [
+    420,
+    -15.529720306396484
+   ],
+   [
+    435,
+    -15.469521522521973
+   ],
+   [
+    450,
+    -15.39891529083252
+   ],
+   [
+    465,
+    -15.316593170166016
+   ],
+   [
+    480,
+    -15.234045028686523
+   ],
+   [
+    495,
+    -15.152993202209473
+   ],
+   [
+    510,
+    -15.065655708312988
+   ],
+   [
+    525,
+    -14.964556694030762
+   ],
+   [
+    540,
+    -14.871768951416016
+   ],
+   [
+    555,
+    -14.76148509979248
+   ],
+   [
+    570,
+    -14.623000144958496
+   ],
+   [
+    585,
+    -14.486428260803223
+   ],
+   [
+    600,
+    -14.329158782958984
+   ],
+   [
+    615,
+    -14.163337707519531
+   ],
+   [
+    630,
+    -13.96136474609375
+   ],
+   [
+    645,
+    -13.786588668823242
+   ],
+   [
+    660,
+    -13.582918167114258
+   ],
+   [
+    675,
+    -13.333776473999023
+   ],
+   [
+    690,
+    -13.174359321594238
+   ],
+   [
+    705,
+    -12.903779983520508
+   ],
+   [
+    720,
+    -12.62004566192627
+   ],
+   [
+    735,
+    -12.349796295166016
+   ],
+   [
+    750,
+    -11.978293418884277
+   ],
+   [
+    765,
+    -11.717708587646484
+   ],
+   [
+    780,
+    -11.443241119384766
+   ],
+   [
+    795,
+    -11.138086318969727
+   ],
+   [
+    810,
+    -10.956740379333496
+   ],
+   [
+    825,
+    -10.709975242614746
+   ],
+   [
+    840,
+    -10.468294143676758
+   ],
+   [
+    855,
+    -10.323339462280273
+   ],
+   [
+    870,
+    -10.209314346313477
+   ],
+   [
+    885,
+    -9.9532470703125
+   ],
+   [
+    900,
+    -9.90056324005127
+   ]
+  ],
+  "budget": 150
+ }
+}
